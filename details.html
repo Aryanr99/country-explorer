@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Details | Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+        <!-- Header -->
+        <header class="header">
+        <div class="header-content">
+            <img src="./assets/world.png" class="logo">
+            <h1>Country Explorer</h1>
+        </div>
+    </header>
+
+        <!-- Back Button -->
+        <button id="back-btn" class="back-btn">Back</button>
+
+        <!-- Country Details -->
+        <main class="details-container">
+
+            <h2 id="country-name">Country Name</h2>
+
+            <img
+                id="country-flag"
+                class="country-details-flag"
+                src=""
+                alt="Country flag"
+            >
+
+            <div class="country-info">
+                <p><strong>Population:</strong> <span id="population"></span></p>
+                <p><strong>Region:</strong> <span id="region"></span></p>
+                <p><strong>Sub region:</strong> <span id="sub-region"></span></p>
+                <p><strong>Capital:</strong> <span id="capital"></span></p>
+                <p><strong>Currencies:</strong> <span id="currencies"></span></p>
+                <p><strong>Languages:</strong> <span id="languages"></span></p>
+            </div>
+
+        </main>
+
+
+    <script src="detail.js"></script>
+</body>
+</html>
